@@ -15,8 +15,8 @@
             "id": 29048891,
             "language": "F#",
             "license": "MIT",
-            "last_commit": "2026-11-29T02:04:33Z",
-            "open_issues": 1358,
+            "last_commit": "2026-12-01T02:02:55Z",
+            "open_issues": 1364,
             "owner": "dotnet",
             "repo": "fsharp",
             "stars": 4357,
@@ -75,7 +75,7 @@
             "open_issues": 351,
             "owner": "fsharp",
             "repo": "fslang-suggestions",
-            "stars": 373,
+            "stars": 374,
             "topics": []
           },
           "first_seen": "2026-08-28T07:07:26.151Z"
@@ -98,11 +98,11 @@
             "id": 17620347,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-29T18:11:53Z",
-            "open_issues": 4560,
+            "last_commit": "2026-12-01T00:38:45Z",
+            "open_issues": 4563,
             "owner": "dotnet",
             "repo": "aspnetcore",
-            "stars": 38553,
+            "stars": 38551,
             "topics": [
               "aspnetcore",
               "dotnet",
@@ -150,11 +150,11 @@
             "id": 17620347,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-29T18:11:53Z",
-            "open_issues": 4560,
+            "last_commit": "2026-12-01T00:38:45Z",
+            "open_issues": 4563,
             "owner": "dotnet",
             "repo": "aspnetcore",
-            "stars": 38553,
+            "stars": 38551,
             "topics": [
               "aspnetcore",
               "dotnet",
@@ -180,7 +180,7 @@
             "open_issues": 49,
             "owner": "giraffe-fsharp",
             "repo": "Giraffe",
-            "stars": 2256,
+            "stars": 2257,
             "topics": [
               "aspnet-core",
               "dotliquid",
@@ -210,11 +210,11 @@
             "id": 14964475,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-28T07:49:27Z",
-            "open_issues": 2048,
+            "last_commit": "2026-12-01T10:51:29Z",
+            "open_issues": 2035,
             "owner": "AvaloniaUI",
             "repo": "Avalonia",
-            "stars": 31898,
+            "stars": 31902,
             "topics": [
               "android",
               "app-framework",
@@ -282,11 +282,11 @@
             "id": 262395224,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-30T04:28:03Z",
-            "open_issues": 1263,
+            "last_commit": "2026-12-01T12:20:28Z",
+            "open_issues": 1298,
             "owner": "dotnet",
             "repo": "maui",
-            "stars": 23320,
+            "stars": 23319,
             "topics": [
               "android",
               "desktop",
@@ -343,8 +343,8 @@
             "id": 65080725,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-28T02:02:39Z",
-            "open_issues": 35,
+            "last_commit": "2026-12-01T11:17:03Z",
+            "open_issues": 31,
             "owner": "microsoft",
             "repo": "testfx",
             "stars": 1063,
@@ -410,11 +410,11 @@
             "id": 210716005,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-30T00:59:48Z",
-            "open_issues": 8469,
+            "last_commit": "2026-12-01T11:29:27Z",
+            "open_issues": 8501,
             "owner": "dotnet",
             "repo": "runtime",
-            "stars": 18475,
+            "stars": 18478,
             "topics": [
               "dotnet",
               "hacktoberfest",
@@ -456,11 +456,11 @@
             "id": 153711945,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-30T02:31:19Z",
-            "open_issues": 1696,
+            "last_commit": "2026-12-01T05:02:40Z",
+            "open_issues": 1697,
             "owner": "dotnet",
             "repo": "wpf",
-            "stars": 7765,
+            "stars": 7769,
             "topics": [
               "dotnet",
               "help-wanted",
@@ -514,11 +514,11 @@
             "id": 28232663,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-29T16:03:11Z",
-            "open_issues": 667,
+            "last_commit": "2026-11-30T20:31:11Z",
+            "open_issues": 668,
             "owner": "dotnet",
             "repo": "orleans",
-            "stars": 10933,
+            "stars": 10935,
             "topics": [
               "actor-model",
               "actors",
@@ -545,8 +545,8 @@
             "id": 15509440,
             "language": "C#",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T03:28:32Z",
-            "open_issues": 457,
+            "last_commit": "2026-12-01T01:21:46Z",
+            "open_issues": 455,
             "owner": "akkadotnet",
             "repo": "akka.net",
             "stars": 5096,
@@ -834,7 +834,7 @@
             "open_issues": 0,
             "owner": "MoiraeSoftware",
             "repo": "Myriad",
-            "stars": 390,
+            "stars": 391,
             "topics": [
               "codegenerator",
               "fsharp"
@@ -888,8 +888,8 @@
             "id": 49417923,
             "language": "F#",
             "license": "MIT",
-            "last_commit": "2026-11-29T11:31:40Z",
-            "open_issues": 168,
+            "last_commit": "2026-11-30T22:37:13Z",
+            "open_issues": 158,
             "owner": "fable-compiler",
             "repo": "Fable",
             "stars": 3171,
@@ -1071,8 +1071,8 @@
             "id": 32942820,
             "language": "F#",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-08T20:20:30Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-01T03:11:03Z",
+            "open_issues": 2,
             "owner": "fsprojects",
             "repo": "FSharp.Control.AsyncSeq",
             "stars": 176,
@@ -1122,11 +1122,11 @@
             "id": 465911780,
             "language": "F#",
             "license": "MIT",
-            "last_commit": "2026-11-23T18:56:15Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-01T07:02:55Z",
+            "open_issues": 6,
             "owner": "TheAngryByrd",
             "repo": "IcedTasks",
-            "stars": 150,
+            "stars": 151,
             "topics": [
               "async-await",
               "dotnet",
@@ -1218,7 +1218,7 @@
             "open_issues": 20,
             "owner": "fsprojects",
             "repo": "FSharpx.Async",
-            "stars": 96,
+            "stars": 97,
             "topics": []
           },
           "first_seen": "2026-08-28T07:07:26.151Z"
@@ -1245,7 +1245,7 @@
             "open_issues": 36,
             "owner": "fsprojects",
             "repo": "Argu",
-            "stars": 487,
+            "stars": 488,
             "topics": []
           },
           "first_seen": "2026-08-28T07:07:26.151Z"
@@ -1425,7 +1425,7 @@
             "open_issues": 11,
             "owner": "fslaborg",
             "repo": "Deedle",
-            "stars": 1006,
+            "stars": 1007,
             "topics": []
           },
           "first_seen": "2026-08-28T07:07:26.151Z"
@@ -1528,7 +1528,7 @@
             "open_issues": 5,
             "owner": "fsprojects",
             "repo": "SIMDArray",
-            "stars": 140,
+            "stars": 141,
             "topics": [
               "fsharp",
               "parallel",
@@ -1648,11 +1648,11 @@
                 "id": 7979677,
                 "language": "F#",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T12:19:01Z",
-                "open_issues": 78,
+                "last_commit": "2026-12-01T00:56:37Z",
+                "open_issues": 80,
                 "owner": "fsprojects",
                 "repo": "fantomas",
-                "stars": 839,
+                "stars": 840,
                 "topics": [
                   "ast",
                   "formatter",
@@ -1698,7 +1698,7 @@
                 "open_issues": 94,
                 "owner": "fsprojects",
                 "repo": "FSharpLint",
-                "stars": 332,
+                "stars": 333,
                 "topics": [
                   "dotnet",
                   "fsharp",
@@ -1862,7 +1862,7 @@
                 "open_issues": 3,
                 "owner": "d-edge",
                 "repo": "fasmi",
-                "stars": 194,
+                "stars": 195,
                 "topics": [
                   "assembler",
                   "disassembler",
@@ -1931,7 +1931,7 @@
             "open_issues": 10,
             "owner": "fsprojects",
             "repo": "FSharpx.Extras",
-            "stars": 696,
+            "stars": 697,
             "topics": [
               "hacktoberfest"
             ]
@@ -1954,7 +1954,7 @@
             "open_issues": 5,
             "owner": "demystifyfp",
             "repo": "FsToolkit.ErrorHandling",
-            "stars": 553,
+            "stars": 554,
             "topics": [
               "category-theory",
               "error-handling",
@@ -2027,7 +2027,7 @@
             "open_issues": 0,
             "owner": "eiriktsarpalis",
             "repo": "TypeShape",
-            "stars": 325,
+            "stars": 326,
             "topics": [
               "fsharp",
               "generic-programming"
@@ -2178,7 +2178,7 @@
             "open_issues": 12,
             "owner": "xyncro",
             "repo": "aether",
-            "stars": 182,
+            "stars": 183,
             "topics": []
           },
           "first_seen": "2026-08-28T07:07:26.151Z"
@@ -2358,7 +2358,7 @@
             "open_issues": 5,
             "owner": "fsprojects",
             "repo": "fsharp-hashcollections",
-            "stars": 71,
+            "stars": 72,
             "topics": [
               "collections",
               "fsharp",
@@ -2435,11 +2435,11 @@
             "id": 11965691,
             "language": "F#",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T03:02:09Z",
+            "last_commit": "2026-12-01T05:35:23Z",
             "open_issues": 156,
             "owner": "bryanedds",
             "repo": "Nu",
-            "stars": 1377,
+            "stars": 1378,
             "topics": []
           },
           "first_seen": "2026-08-28T07:07:26.151Z"
@@ -2747,7 +2747,7 @@
             "open_issues": 31,
             "owner": "stephan-tolksdorf",
             "repo": "fparsec",
-            "stars": 560,
+            "stars": 561,
             "topics": []
           },
           "first_seen": "2026-08-28T07:07:26.151Z"
@@ -3073,7 +3073,7 @@
             "language": "CSS",
             "license": null,
             "last_commit": "2026-11-25T17:08:07Z",
-            "open_issues": 181,
+            "open_issues": 180,
             "owner": "PragmaticFlow",
             "repo": "NBomber",
             "stars": 2245,
@@ -3104,7 +3104,7 @@
             "open_issues": 11,
             "owner": "fscheck",
             "repo": "FsCheck",
-            "stars": 1259,
+            "stars": 1260,
             "topics": [
               "csharp",
               "fscheck",
@@ -3154,7 +3154,7 @@
             "id": 113666681,
             "language": "F#",
             "license": "MIT",
-            "last_commit": "2026-11-25T18:57:04Z",
+            "last_commit": "2026-11-30T15:35:52Z",
             "open_issues": 6,
             "owner": "SteveGilham",
             "repo": "altcover",
@@ -3293,7 +3293,7 @@
             "open_issues": 3,
             "owner": "cmeeren",
             "repo": "Faqt",
-            "stars": 78,
+            "stars": 79,
             "topics": []
           },
           "first_seen": "2026-08-28T07:07:26.151Z"
@@ -4064,7 +4064,7 @@
             "open_issues": 49,
             "owner": "giraffe-fsharp",
             "repo": "Giraffe",
-            "stars": 2256,
+            "stars": 2257,
             "topics": [
               "aspnet-core",
               "dotliquid",
@@ -4095,7 +4095,7 @@
             "language": "F#",
             "license": "NOASSERTION",
             "last_commit": "2026-10-15T20:53:43Z",
-            "open_issues": 7,
+            "open_issues": 8,
             "owner": "SuaveIO",
             "repo": "suave",
             "stars": 1351,
@@ -4283,7 +4283,7 @@
             "open_issues": 6,
             "owner": "Lanayx",
             "repo": "Oxpecker",
-            "stars": 434,
+            "stars": 435,
             "topics": [
               "asp-net-core",
               "fsharp",
@@ -4358,7 +4358,7 @@
             "open_issues": 8,
             "owner": "elmish",
             "repo": "elmish",
-            "stars": 912,
+            "stars": 913,
             "topics": [
               "elm",
               "fable",
@@ -4626,10 +4626,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2026-03-26T05:16:53Z",
-                "open_issues": 238,
+                "open_issues": 241,
                 "owner": "quozd",
                 "repo": "awesome-dotnet",
-                "stars": 21744,
+                "stars": 21746,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -4675,7 +4675,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T04:32:55.152Z",
+    "last_updated": "2026-12-01T12:21:58.488Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome F# frameworks, libraries, software and resources.",
@@ -4687,7 +4687,7 @@
       "open_issues": 7,
       "owner": "fsprojects",
       "repo": "awesome-fsharp",
-      "stars": 1441,
+      "stars": 1442,
       "topics": [
         "awesome",
         "awesome-list",
